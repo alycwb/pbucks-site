@@ -29,10 +29,10 @@ T['pt'] = dict(
     cards=[
         ('obj-check', 'Missões do seu jeito', 'Todo dia, toda semana ou todo mês, com o valor que você escolher, para uma criança ou para todas. Dá para lembrar a criança no horário combinado.'),
         ('obj-gift', 'Prêmios da família', 'Quem monta a loja são os responsáveis: cada prêmio tem um preço em PBucks e pode levar uma foto. A criança pede o resgate e você libera.'),
-        ('obj-trophy', 'Evolução de verdade', 'Dias seguidos, níveis, gráficos da semana e as missões campeãs de cada criança, para ver o hábito crescer.'),
+        ('obj-grow', 'Evolução de verdade', 'Dias seguidos, níveis, gráficos da semana e as missões mais feitas de cada criança, para ver o hábito crescer.'),
         ('obj-lock', 'Sem conta e sem servidor', 'Não tem cadastro nem senha. Tudo fica no iCloud da própria família e só entra quem recebe um convite.'),
     ],
-    alts=['As missões de hoje no iPhone da criança', 'O responsável aprova as missões feitas', 'A loja de prêmios da família', 'O placar da família na Apple TV'],
+    alts=['As missões de hoje no iPhone da criança', 'O responsável aprova as missões feitas', 'A loja de prêmios da família', 'O painel da família na Apple TV'],
     steps=[
         ('Crie a família.', 'Abra o PBucks no aparelho de um responsável, diga como as crianças chamam você e dê um nome à família.'),
         ('Convide as pessoas.', 'Em Família, adicione cada criança e os outros responsáveis. Cada pessoa recebe um convite (link ou código QR) e abre no próprio aparelho.'),
@@ -43,7 +43,7 @@ T['pt'] = dict(
     blocks=[
         ('Responsável', 'Cria missões e prêmios, aprova, dá bônus e acompanha a evolução.'),
         ('Criança', 'Vê as missões do dia, marca o que fez, junta PBucks e escolhe prêmios.'),
-        ('Apple TV', 'Mostra o placar da família na sala. Só mostra: ninguém aprova nem muda nada por lá.'),
+        ('Apple TV', 'Mostra o painel da família na sala. Só mostra: ninguém aprova nem muda nada por lá.'),
     ],
     help_sub='O que mais perguntam sobre o PBucks.',
     faq=[
@@ -51,7 +51,7 @@ T['pt'] = dict(
         ('Cada pessoa precisa do próprio aparelho?', '<p>Sim. Cada responsável e cada criança usa o PBucks em um aparelho com a própria Conta Apple (a da criança pode ser a conta infantil do Compartilhamento Familiar). É assim que o app sabe quem é quem.</p>'),
         ('Como convido alguém para a família?', '<p>Em <b>Família</b>, adicione a pessoa e envie o convite: um link (por mensagem ou e-mail) ou um código QR para ler com a câmera. Cada convite vale uma vez. Se ele se perder, é só gerar outro.</p>'),
         ('O convite abriu, mas a pessoa não entrou.', '<p>Confira se o PBucks está instalado no aparelho dela e se ela está com a Conta Apple conectada. Depois gere um convite novo em <b>Família</b> e peça para abrir de novo.</p>'),
-        ('Como coloco o placar na Apple TV?', '<p>Instale o PBucks na Apple TV e use nela a mesma Conta Apple de alguém da família. O placar aparece sozinho e troca de página a cada poucos segundos; as setas do controle também trocam.</p>'),
+        ('Como coloco o painel na Apple TV?', '<p>Instale o PBucks na Apple TV e use nela a mesma Conta Apple de alguém da família. O painel aparece sozinho; as setas do controle trocam de página.</p>'),
         ('PBucks é dinheiro de verdade?', '<p>Não. PBucks são pontos da família, sem valor em dinheiro. Quem decide o que eles compram são os responsáveis, na loja de prêmios.</p>'),
         ('Não recebo os avisos.', '<p>Veja em Ajustes &gt; Notificações se o PBucks tem permissão. Os avisos chegam pelo iCloud, então o aparelho precisa estar conectado à internet.</p>'),
         ('Aprovei uma missão sem querer. E agora?', '<p>Dê um ajuste na página da criança: um bônus ou um desconto, com o motivo. O valor entra no histórico dela.</p>'),
@@ -69,7 +69,7 @@ T['pt'] = dict(
     p_secs=[
         ('O que a família registra no app', 'Para funcionar, o app guarda o que os responsáveis e as crianças digitam: o nome da família, o nome ou apelido de cada pessoa, o avatar escolhido, o ano de nascimento das crianças, as missões e os prêmios (inclusive uma foto, se você escolher uma), o que cada criança fez, os PBucks ganhos e gastos, as mensagens trocadas nos pedidos de resgate e, se você enviar um convite por e-mail pelo app, o endereço digitado.'),
         ('Onde isso fica', 'Esses dados ficam <b>no aparelho e no iCloud de quem criou a família</b>, em uma área privada do iCloud (CloudKit, serviço da Apple), e são sincronizados apenas com as pessoas que a família convidou. <b>A Alysoft não tem acesso a essa área</b> e não consegue ver, copiar nem recuperar esses dados. O tratamento feito pela Apple está descrito na <a href="{apple}" rel="noopener">Política de Privacidade da Apple</a> e na <a href="{icloud}" rel="noopener">visão geral de segurança do iCloud</a>.'),
-        ('Quem vê os dados da família', 'Só quem faz parte da família: os responsáveis e as crianças que aceitaram um convite. Cada convite vale uma única vez. A Apple TV mostra o placar apenas quando usa a Conta Apple de alguém da família.'),
+        ('Quem vê os dados da família', 'Só quem faz parte da família: os responsáveis e as crianças que aceitaram um convite. Cada convite vale uma única vez. A Apple TV mostra o painel apenas quando usa a Conta Apple de alguém da família.'),
         ('Crianças', 'O PBucks foi feito para ser usado em família, com os responsáveis no comando: são eles que criam a família, convidam as crianças e decidem as missões e os prêmios. A Alysoft não coleta nenhuma informação de crianças (nem de adultos). O app não tem anúncios, compras, links para fora nem contato com pessoas de fora da família.'),
         ('Fotos', 'Se você escolher uma foto para um prêmio, o app recebe só essa foto, pelo seletor do sistema, e a guarda junto com os dados da família. O app não pede acesso à sua biblioteca de fotos.'),
         ('Avisos (notificações)', 'Os avisos ("missão feita", "prêmio liberado") são entregues pelo serviço de notificações da Apple, a partir do iCloud da família. Eles não passam por servidores da Alysoft. Você pode desligá-los em Ajustes.'),
@@ -96,10 +96,10 @@ T['en'] = dict(
     cards=[
         ('obj-check', 'Missions your way', 'Daily, weekly or monthly, worth what you decide, for one child or for all. The app can remind the child at the time you set.'),
         ('obj-gift', 'The family\'s own prizes', 'Guardians stock the shop: each prize has a price in PBucks and can have a photo. The child asks to redeem and you hand it over.'),
-        ('obj-trophy', 'Real progress', 'Streaks, levels, weekly charts and each child\'s champion missions, to watch the habit grow.'),
+        ('obj-grow', 'Real progress', 'Streaks, levels, weekly charts and each child\'s most-done missions, to watch the habit grow.'),
         ('obj-lock', 'No account, no server', 'No sign-up and no password. Everything lives in the family\'s own iCloud and only invited people get in.'),
     ],
-    alts=['Today\'s missions on the child\'s iPhone', 'The guardian approves finished missions', 'The family\'s prize shop', 'The family scoreboard on Apple TV'],
+    alts=['Today\'s missions on the child\'s iPhone', 'The guardian approves finished missions', 'The family\'s prize shop', 'The family board on Apple TV'],
     steps=[
         ('Create the family.', 'Open PBucks on a guardian\'s device, say what the kids call you and name the family.'),
         ('Invite everyone.', 'In Família, add each child and the other guardians. Each person gets an invitation (a link or a QR code) and opens it on their own device.'),
@@ -110,7 +110,7 @@ T['en'] = dict(
     blocks=[
         ('Guardian', 'Creates missions and prizes, approves, gives bonuses and follows progress.'),
         ('Child', 'Sees the day\'s missions, marks what is done, saves PBucks and picks prizes.'),
-        ('Apple TV', 'Shows the family scoreboard in the living room. It only shows: nothing is approved or changed there.'),
+        ('Apple TV', 'Shows the family board in the living room. It only shows: nothing is approved or changed there.'),
     ],
     help_sub='What people ask most about PBucks.',
     faq=[
@@ -118,7 +118,7 @@ T['en'] = dict(
         ('Does each person need their own device?', '<p>Yes. Each guardian and each child uses PBucks on a device with their own Apple Account (a child can use a child account from Family Sharing). That is how the app knows who is who.</p>'),
         ('How do I invite someone?', '<p>In <b>Família</b>, add the person and send the invitation: a link (by message or e-mail) or a QR code to scan with the camera. Each invitation works once. If it gets lost, make another.</p>'),
         ('The invitation opened, but the person did not join.', '<p>Check that PBucks is installed on their device and that they are signed in to their Apple Account. Then make a new invitation in <b>Família</b> and ask them to open it again.</p>'),
-        ('How do I put the scoreboard on Apple TV?', '<p>Install PBucks on the Apple TV and use the Apple Account of someone in the family on it. The scoreboard appears by itself and turns pages every few seconds; the arrows on the remote turn them too.</p>'),
+        ('How do I put the family board on Apple TV?', '<p>Install PBucks on the Apple TV and use the Apple Account of someone in the family on it. The family board appears by itself; the arrows on the remote turn its pages.</p>'),
         ('Are PBucks real money?', '<p>No. PBucks are the family\'s points, with no cash value. Guardians decide what they buy, in the prize shop.</p>'),
         ('I am not getting notifications.', '<p>Check in Settings &gt; Notifications that PBucks is allowed. Notifications come through iCloud, so the device must be online.</p>'),
         ('I approved a mission by mistake.', '<p>Make an adjustment on the child\'s page: a bonus or a discount, with a reason. It goes into the child\'s history.</p>'),
@@ -136,7 +136,7 @@ T['en'] = dict(
     p_secs=[
         ('What the family records in the app', 'To work, the app stores what guardians and children type: the family\'s name, each person\'s name or nickname, the chosen avatar, the children\'s year of birth, the missions and prizes (including a photo, if you choose one), what each child did, the PBucks earned and spent, the messages exchanged on prize requests and, if you send an invitation by e-mail from the app, the address you typed.'),
         ('Where it is kept', 'This data is kept <b>on the device and in the iCloud of the person who created the family</b>, in a private area of iCloud (CloudKit, an Apple service), and is synced only with the people the family invited. <b>Alysoft has no access to that area</b> and cannot see, copy or recover this data. Apple\'s handling of it is described in <a href="{apple}" rel="noopener">Apple\'s Privacy Policy</a> and in the <a href="{icloud}" rel="noopener">iCloud data security overview</a>.'),
-        ('Who sees the family\'s data', 'Only the members of the family: the guardians and children who accepted an invitation. Each invitation works only once. An Apple TV shows the scoreboard only when it uses the Apple Account of someone in the family.'),
+        ('Who sees the family\'s data', 'Only the members of the family: the guardians and children who accepted an invitation. Each invitation works only once. An Apple TV shows the family board only when it uses the Apple Account of someone in the family.'),
         ('Children', 'PBucks is made to be used as a family, with guardians in charge: they create the family, invite the children and decide the missions and prizes. Alysoft does not collect any information from children (or from adults). The app has no ads, no purchases, no outside links and no contact with people outside the family.'),
         ('Photos', 'If you choose a photo for a prize, the app receives only that photo, through the system picker, and stores it with the family\'s data. The app does not ask for access to your photo library.'),
         ('Notifications', 'Notifications ("mission done", "prize released") are delivered by Apple\'s notification service, from the family\'s iCloud. They do not pass through any Alysoft server. You can turn them off in Settings.'),
